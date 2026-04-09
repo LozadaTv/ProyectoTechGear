@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechGear - Iniciar Sesión</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <script>
+        tailwind.config = { theme: { extend: { colors: { brand: '#007bff' } } } }
+    </script>
+</head>
+<body class="bg-gray-50 text-gray-800 flex flex-col min-h-screen font-sans">
+    
+    <!-- Navbar (Simplified) -->
+    <nav class="bg-white border-b shadow-sm sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex justify-center items-center h-16">
+            <a href="index.html" class="flex-shrink-0 flex items-center">
+                <i class="fa-solid fa-microchip text-brand text-2xl mr-2"></i>
+                <span class="font-bold text-xl text-gray-900">TechGear</span>
+            </a>
+        </div>
+    </nav>
+
+    <main class="flex-grow flex items-center justify-center p-4">
+        <div class="bg-white rounded-xl shadow-lg border border-gray-100 p-8 max-w-md w-full">
+            <h2 class="text-2xl font-bold text-center text-gray-900 mb-6">Iniciar Sesión</h2>
+            
+            <form class="space-y-5">
+                <div>
+                    <label class="block text-sm font-medium text-gray-700 mb-1">Correo Electrónico</label>
+                    <input type="email" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-brand focus:outline-none" placeholder="correo@ejemplo.com">
+                </div>
+                <div>
+                    <label class="block text-sm font-medium text-gray-700 mb-1">Contraseña</label>
+                    <input type="password" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-brand focus:outline-none" placeholder="••••••••">
+                </div>
+                
+                <div class="flex items-center justify-between">
+                    <label class="flex items-center text-sm text-gray-600">
+                        <input type="checkbox" class="rounded text-brand focus:ring-brand mr-2"> Recordarme
+                    </label>
+                    <a href="#" class="text-sm text-brand hover:underline font-medium">¿Olvidaste tu contraseña?</a>
+                </div>
+                
+                <button type="button" onclick="window.location.href='account.html'" class="w-full bg-brand text-white font-bold py-2.5 rounded-lg hover:bg-blue-600 transition">
+                    Ingresar
+                </button>
+            </form>
+
+            <div class="mt-6">
+                <div class="relative">
+                    <div class="absolute inset-0 flex items-center"><div class="w-full border-t border-gray-300"></div></div>
+                    <div class="relative flex justify-center text-sm">
+                        <span class="px-2 bg-white text-gray-500">O ingresa con</span>
+                    </div>
+                </div>
+                
+                <div class="mt-6 grid grid-cols-2 gap-3">
+                    <button class="flex justify-center items-center border border-gray-300 rounded-lg px-4 py-2 bg-white text-gray-700 hover:bg-gray-50 transition">
+                        <i class="fa-brands fa-google text-red-500 mr-2"></i> Google
+                    </button>
+                    <button class="flex justify-center items-center border border-gray-300 rounded-lg px-4 py-2 bg-white text-gray-700 hover:bg-gray-50 transition">
+                        <i class="fa-brands fa-github text-gray-900 mr-2"></i> GitHub
+                    </button>
+                </div>
+            </div>
+            
+            <p class="mt-8 text-center text-sm text-gray-600">
+                ¿No tienes una cuenta? <a href="register.html" class="text-brand font-bold hover:underline">Regístrate</a>
+            </p>
+        </div>
+    </main>
+
+    <footer class="bg-white py-4 text-center text-sm text-gray-500 border-t">
+        &copy; 2026 TechGear. Todos los derechos reservados.
+    </footer>
+</body>
+</html>

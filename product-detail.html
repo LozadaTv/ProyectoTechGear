@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="description" content="Tienda virtual de componentes de computador y hardware de alto rendimiento.">
+  <meta name="keywords" content="tecnologia, hardware, pc gamer, componentes, tienda virtual">
+  <meta name="author" content="TechGear">
+  <link rel="shortcut icon" href="./favicon.svg" type="image/svg+xml" sizes="16x16">
+  <title>TechGear - Detalle de Producto</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="layout-container site-header-row">
+      <a href="index.html" class="brand-link"><i class="fa-solid fa-microchip"></i><span>TechGear</span></a>
+      <div class="search-box js-autocomplete">
+        <i class="fa-solid fa-search search-icon"></i>
+        <input class="search-input js-autocomplete-input" type="text" placeholder="Buscar productos...">
+        <div class="autocomplete-list js-autocomplete-list"></div>
+      </div>
+      <nav class="nav-main">
+        <a href="catalog.html" class="nav-link hide-mobile">Catalogo</a>
+        <a href="info.html" class="nav-link hide-mobile">Sobre Nosotros</a>
+        <a href="cart.html" class="nav-icon-link"><i class="fa-solid fa-shopping-cart"></i><span class="cart-count-badge js-cart-count">0</span></a>
+        <a href="account.html" class="nav-icon-link"><i class="fa-solid fa-user"></i></a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="site-main">
+    <div class="layout-container" style="padding:2rem 0 3rem;">
+      <nav class="breadcrumb">
+        <a href="index.html">Inicio</a><span>/</span>
+        <a href="catalog.html">Catalogo</a><span>/</span>
+        <a href="catalog.html">Memoria RAM</a><span>/</span>
+        <span>Corsair Vengeance RGB</span>
+      </nav>
+
+      <section class="detail-panel detail-layout">
+        <div>
+          <div class="gallery-main"><img src="https://http2.mlstatic.com/D_NQ_NP_714013-MLB52912102402_122022-O.webp" alt="Corsair Vengeance RGB DDR5"></div>
+          <div class="thumb-list">
+            <button class="thumb-item is-active"><img src="https://http2.mlstatic.com/D_NQ_NP_714013-MLB52912102402_122022-O.webp" alt="Thumb 1"></button>
+            <button class="thumb-item"><img src="https://enjoyvideogames.com.co/wp-content/uploads/2025/10/20-236-909-02.webp" alt="Thumb 2"></button>
+            <button class="thumb-item"><img src="https://images.unsplash.com/photo-1591799264318-7e6ef8ddb7ea?auto=format&fit=crop&q=80&w=200&h=200" alt="Thumb 3"></button>
+          </div>
+        </div>
+
+        <div>
+          <p style="margin:0;color:var(--brand);font-weight:800;text-transform:uppercase;">Corsair</p>
+          <h1 class="page-heading" style="font-size:2.1rem;">Corsair Vengeance RGB DDR5</h1>
+          <p style="margin-top:-0.3rem;color:#7f8fa1;">(128 resenas)</p>
+
+          <div style="border-bottom:1px solid var(--line);padding-bottom:1rem;margin-bottom:1rem;">
+            <p style="font-size:2.3rem;margin:0 0 0.5rem;font-weight:800;">$129.99</p>
+            <span class="stock-chip"><i class="fa-solid fa-check-circle"></i>En Stock (12 unidades disp.)</span>
+          </div>
+
+          <h3 style="margin-bottom:0.5rem;">Capacidad y Velocidad</h3>
+          <div class="variant-grid">
+            <button class="variant-btn">16GB (2x8GB) 5200MHz</button>
+            <button class="variant-btn is-selected">32GB (2x16GB) 6000MHz</button>
+            <button class="variant-btn">64GB (2x32GB) 6000MHz</button>
+          </div>
+
+          <div style="display:flex;gap:0.8rem;margin-top:1.3rem;align-items:center;">
+            <div class="qty-control">
+              <button type="button">-</button>
+              <input type="text" value="1" readonly>
+              <button type="button">+</button>
+            </div>
+            <button class="btn-primary js-add-to-cart" data-product-id="p1" data-product-name="Corsair Vengeance RGB DDR5" data-product-price="129.99" style="flex:1;">Agregar al Carrito</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-block" style="padding-bottom:0;">
+        <h2 class="section-title">Descripcion del Producto</h2>
+        <div class="surface-panel" style="padding:1.25rem;color:#546477;line-height:1.6;">
+          <p>Empuja los limites de tu sistema con memoria DDR5, logrando frecuencias mas rapidas, mayores capacidades y mejor rendimiento que la generacion anterior.</p>
+          <p><strong>Iluminacion RGB dinamica de 10 zonas:</strong> Ilumina tu sistema con diez LEDs RGB ultrabrillantes direccionables por modulo.</p>
+          <ul>
+            <li>Regulacion de voltaje incorporada (PMIC) para overclocking estable.</li>
+            <li>Perfiles Intel XMP 3.0 para rendimiento optimo de un clic.</li>
+            <li>Disipador de calor de aluminio solido.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section-block">
+        <h2 class="section-title">Productos Relacionados</h2>
+        <div class="product-grid">
+          <article class="product-card"><div class="product-media"><img src="https://images.unsplash.com/photo-1591799264318-7e6ef8ddb7ea?auto=format&fit=crop&q=80&w=150&h=150" alt="AMD Ryzen 7 7800X3D"></div><h3 class="product-title">AMD Ryzen 7 7800X3D</h3><div class="product-row"><span class="price-tag">$449.00</span></div></article>
+          <article class="product-card"><div class="product-media"><img src="https://images.unsplash.com/photo-1587202372634-32705e3bf49c?auto=format&fit=crop&q=80&w=150&h=150" alt="Gigabyte RTX 4070 Ti"></div><h3 class="product-title">Gigabyte RTX 4070 Ti</h3><div class="product-row"><span class="price-tag">$799.00</span></div></article>
+          <article class="product-card"><div class="product-media"><img src="https://m.media-amazon.com/images/I/51cqaiSEi9L._AC_UF894,1000_QL80_.jpg" alt="Samsung 980 Pro 1TB"></div><h3 class="product-title">Samsung 980 Pro 1TB</h3><div class="product-row"><span class="price-tag">$89.99</span></div></article>
+          <article class="product-card"><div class="product-media"><img src="https://images.unsplash.com/photo-1541807084-5c52b6b3adef?auto=format&fit=crop&q=80&w=150&h=150" alt="Corsair H150i Elite"></div><h3 class="product-title">Corsair H150i Elite</h3><div class="product-row"><span class="price-tag">$189.99</span></div></article>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="layout-container footer-grid">
+      <div><a href="index.html" class="brand-link"><i class="fa-solid fa-microchip"></i><span>TechGear</span></a><p>Tu tienda de confianza para armar la PC perfecta.</p></div>
+      <div><h4 class="footer-title">Enlaces Rapidos</h4><p><a href="info.html">Contacto</a></p><p><a href="info.html">Preguntas Frecuentes</a></p><p><a href="info.html">Devoluciones</a></p></div>
+      <div><h4 class="footer-title">Soporte</h4><p>soporte@techgear.com</p><p>+1 800 123 4567</p></div>
+    </div>
+    <div class="layout-container footer-note">&copy; 2026 TechGear. Todos los derechos reservados.</div>
+  </footer>
+
+  <script src="./script.js"></script>
+</body>
+</html>

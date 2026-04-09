@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="description" content="Tienda virtual de componentes de computador y hardware de alto rendimiento.">
+  <meta name="keywords" content="tecnologia, hardware, pc gamer, componentes, tienda virtual">
+  <meta name="author" content="TechGear">
+  <link rel="shortcut icon" href="./favicon.svg" type="image/svg+xml" sizes="16x16">
+  <title>TechGear - Buscar</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="layout-container site-header-row">
+      <a href="index.html" class="brand-link"><i class="fa-solid fa-microchip"></i><span>TechGear</span></a>
+
+      <div class="search-box js-autocomplete">
+        <i class="fa-solid fa-search search-icon"></i>
+        <input class="search-input js-autocomplete-input" type="text" value="Ryzen" placeholder="Buscar productos...">
+        <div class="autocomplete-list js-autocomplete-list is-open">
+          <button class="autocomplete-item" type="button"><span>Ryzen 7 7800X3D</span><span>CPU</span></button>
+          <button class="autocomplete-item" type="button"><span>Ryzen 9 7950X</span><span>CPU</span></button>
+          <button class="autocomplete-item" type="button"><span>Ryzen 5 5600X</span><span>CPU</span></button>
+        </div>
+      </div>
+
+      <nav class="nav-main">
+        <a href="catalog.html" class="nav-link hide-mobile">Catalogo</a>
+        <a href="info.html" class="nav-link hide-mobile">Sobre Nosotros</a>
+        <a href="cart.html" class="nav-icon-link"><i class="fa-solid fa-shopping-cart"></i><span class="cart-count-badge js-cart-count">0</span></a>
+        <a href="account.html" class="nav-icon-link"><i class="fa-solid fa-user"></i></a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="site-main">
+    <section class="layout-container" style="padding:2rem 0 3rem;">
+      <h1 class="section-title">Resultados de busqueda para <span style="color:var(--brand);">"Ryzen"</span></h1>
+      <p style="color:var(--muted);margin-top:-0.8rem;">Se encontraron 3 productos.</p>
+
+      <div class="product-grid" style="margin-top:1.2rem;">
+        <article class="product-card"><div class="product-media"><img src="https://images.unsplash.com/photo-1591799264318-7e6ef8ddb7ea?auto=format&fit=crop&q=80&w=200&h=200" alt="AMD Ryzen 7 7800X3D"></div><h3 class="product-title"><a href="product-detail.html">AMD Ryzen 7 7800X3D</a></h3><p class="product-meta">8 Cores, AM5</p><div class="product-row"><span class="price-tag">$449.00</span><button class="btn-icon js-add-to-cart" data-product-id="p2" data-product-name="AMD Ryzen 7 7800X3D" data-product-price="449"><i class="fa-solid fa-cart-shopping"></i></button></div></article>
+        <article class="product-card"><div class="product-media"><img src="https://images.unsplash.com/photo-1591799264318-7e6ef8ddb7ea?auto=format&fit=crop&q=80&w=200&h=200" alt="AMD Ryzen 9 7950X"></div><h3 class="product-title"><a href="product-detail.html">AMD Ryzen 9 7950X</a></h3><p class="product-meta">16 Cores, AM5</p><div class="product-row"><span class="price-tag">$699.00</span><button class="btn-icon js-add-to-cart" data-product-id="p-ryzen9" data-product-name="AMD Ryzen 9 7950X" data-product-price="699"><i class="fa-solid fa-cart-shopping"></i></button></div></article>
+        <article class="product-card"><div class="product-media"><img src="https://images.unsplash.com/photo-1591799264318-7e6ef8ddb7ea?auto=format&fit=crop&q=80&w=200&h=200" alt="AMD Ryzen 5 5600X"></div><h3 class="product-title"><a href="product-detail.html">AMD Ryzen 5 5600X</a></h3><p class="product-meta">6 Cores, AM4</p><div class="product-row"><span class="price-tag">$159.00</span><button class="btn-icon js-add-to-cart" data-product-id="p-ryzen5" data-product-name="AMD Ryzen 5 5600X" data-product-price="159"><i class="fa-solid fa-cart-shopping"></i></button></div></article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div class="layout-container footer-note">&copy; 2026 TechGear. Todos los derechos reservados.</div></footer>
+  <script src="./script.js"></script>
+</body>
+</html>

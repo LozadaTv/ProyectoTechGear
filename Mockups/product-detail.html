@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechGear - Detalle de Producto</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <script>tailwind.config = { theme: { extend: { colors: { brand: '#007bff' } } } }</script>
+</head>
+<body class="bg-gray-50 text-gray-800 flex flex-col min-h-screen font-sans">
+    
+    <!-- Navbar -->
+    <nav class="bg-white border-b shadow-sm sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <a href="index.html" class="flex-shrink-0 flex items-center">
+                    <i class="fa-solid fa-microchip text-brand text-2xl mr-2"></i>
+                    <span class="font-bold text-xl text-gray-900">TechGear</span>
+                </a>
+                <div class="hidden md:flex flex-1 max-w-xl mx-8 relative">
+                    <input type="text" placeholder="Buscar productos..." class="w-full pl-10 pr-4 py-2 rounded-lg border border-gray-300 focus:ring-2 focus:ring-brand focus:outline-none">
+                    <i class="fa-solid fa-search absolute left-3 top-1/2 transform -translate-y-1/2 text-gray-400"></i>
+                </div>
+                <div class="flex items-center space-x-6">
+                    <a href="catalog.html" class="text-gray-600 hover:text-brand font-medium hidden md:block border-b-2 border-transparent hover:border-brand transition py-5">Catálogo</a>
+                    <a href="info.html" class="text-gray-600 hover:text-brand font-medium hidden md:block">Sobre Nosotros</a>
+                    <a href="cart.html" class="text-gray-600 hover:text-brand relative"><i class="fa-solid fa-shopping-cart text-xl"></i></a>
+                    <a href="account.html" class="text-gray-600 hover:text-brand"><i class="fa-solid fa-user text-xl"></i></a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="flex-grow max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 w-full">
+        <!-- Breadcrumbs -->
+        <nav class="text-sm mb-6 text-gray-500">
+            <a href="index.html" class="hover:text-brand">Inicio</a> <span class="mx-2">/</span>
+            <a href="catalog.html" class="hover:text-brand">Catálogo</a> <span class="mx-2">/</span>
+            <a href="catalog.html" class="hover:text-brand">Memoria RAM</a> <span class="mx-2">/</span>
+            <span class="text-gray-800 font-medium">Corsair Vengeance RGB</span>
+        </nav>
+
+        <div class="bg-white rounded-xl shadow-sm border border-gray-100 p-6 md:p-8 flex flex-col md:flex-row gap-10">
+            
+            <!-- Left: Gallery -->
+            <div class="md:w-1/2 flex flex-col gap-4">
+                <div class="aspect-square bg-white rounded-xl flex justify-center items-center overflow-hidden border p-4">
+                    <img src="https://http2.mlstatic.com/D_NQ_NP_714013-MLB52912102402_122022-O.webp" alt="Corsair Vengeance RGB DDR5" class="object-contain h-full w-full mix-blend-multiply">
+                </div>
+                <div class="flex gap-4 overflow-x-auto pb-2">
+                    <div class="w-20 h-20 flex-shrink-0 bg-white rounded-lg border-2 border-brand flex justify-center items-center overflow-hidden cursor-pointer">
+                        <img src="https://http2.mlstatic.com/D_NQ_NP_714013-MLB52912102402_122022-O.webp" alt="Thumbnail 1" class="object-contain h-full w-full mix-blend-multiply">
+                    </div>
+                    <div class="w-20 h-20 flex-shrink-0 bg-white rounded-lg border border-gray-200 flex justify-center items-center overflow-hidden cursor-pointer hover:border-brand transition">
+                        <img src="https://enjoyvideogames.com.co/wp-content/uploads/2025/10/20-236-909-02.webp" alt="Thumbnail 2" class="object-contain h-full w-full mix-blend-multiply">
+                    </div>
+                    <div class="w-20 h-20 flex-shrink-0 bg-white rounded-lg border border-gray-200 flex justify-center items-center overflow-hidden cursor-pointer hover:border-brand transition">
+                        <img src="https://images.unsplash.com/photo-1591799264318-7e6ef8ddb7ea?auto=format&fit=crop&q=80&w=200&h=200" alt="Thumbnail 3" class="object-contain h-full w-full mix-blend-multiply">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right: Details -->
+            <div class="md:w-1/2 flex flex-col">
+                <span class="text-sm text-brand font-bold uppercase tracking-wider mb-2">Corsair</span>
+                <h1 class="text-3xl font-bold text-gray-900 mb-2">Corsair Vengeance RGB DDR5</h1>
+                <div class="flex items-center mb-6">
+                    <div class="flex text-yellow-400 text-sm">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i>
+                    </div>
+                    <span class="text-gray-500 text-sm ml-2">(128 reseñas)</span>
+                </div>
+
+                <div class="mb-6 pb-6 border-b">
+                    <div class="flex items-end mb-2">
+                        <span class="text-4xl font-extrabold text-gray-900">$129.99</span>
+                    </div>
+                    <div class="flex items-center text-sm font-medium text-green-600 bg-green-50 w-fit px-3 py-1 rounded-full border border-green-200">
+                        <i class="fa-solid fa-check-circle mr-1.5"></i> En Stock (12 unidades disp.)
+                    </div>
+                </div>
+
+                <!-- Variant Selector -->
+                <div class="mb-8">
+                    <h3 class="text-sm font-bold text-gray-900 mb-3">Capacidad y Velocidad</h3>
+                    <div class="grid grid-cols-2 gap-3">
+                        <button class="border border-gray-200 rounded-lg py-3 text-sm font-medium text-gray-700 hover:border-brand transition">16GB (2x8GB) 5200MHz</button>
+                        <button class="border-2 border-brand bg-blue-50 rounded-lg py-3 text-sm font-bold text-brand shadow-sm relative overflow-hidden">
+                            <span class="absolute top-0 right-0 bg-brand text-white text-[10px] uppercase font-bold px-2 py-0.5 rounded-bl-lg">Elegido</span>
+                            32GB (2x16GB) 6000MHz
+                        </button>
+                        <button class="border border-gray-200 rounded-lg py-3 text-sm font-medium text-gray-700 hover:border-brand transition">64GB (2x32GB) 6000MHz</button>
+                    </div>
+                </div>
+
+                <!-- Actions -->
+                <div class="flex gap-4 mt-auto">
+                    <div class="flex items-center border border-gray-300 rounded-lg bg-gray-50 h-12 w-32">
+                        <button class="w-10 h-full text-gray-600 hover:text-brand font-bold">-</button>
+                        <input type="text" value="1" class="w-full text-center bg-transparent border-none font-bold text-gray-900 focus:outline-none" readonly>
+                        <button class="w-10 h-full text-gray-600 hover:text-brand font-bold">+</button>
+                    </div>
+                    <button onclick="window.location.href='cart.html'" class="flex-1 bg-brand text-white font-bold h-12 rounded-lg shadow-sm hover:bg-blue-600 transition flex justify-center items-center">
+                        <i class="fa-solid fa-cart-shopping mr-2"></i> Agregar al Carrito
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Description Tab -->
+        <div class="mt-12">
+            <h2 class="text-xl font-bold border-b pb-4 mb-6">Descripción del Producto</h2>
+            <div class="bg-white p-6 rounded-xl border border-gray-100 shadow-sm text-gray-600 space-y-4 text-sm leading-relaxed">
+                <p>Empuja los límites de tu sistema como nunca antes con la memoria DDR5, logrando frecuencias aún más rápidas, mayores capacidades y mejor rendimiento que la generación anterior.</p>
+                <p><strong>Iluminación RGB Dinámica de 10 Zonas:</strong> Ilumina tu sistema con diez LEDs RGB ultrabrillantes, individualmente direccionables por módulo, alojados en una barra de luz panorámica.</p>
+                <ul class="list-disc pl-5 mt-2 space-y-2">
+                    <li>Regulación de voltaje incorporada (PMIC) para overclocking estable.</li>
+                    <li>Perfiles personalizados Intel XMP 3.0 para un rendimiento óptimo de un solo clic.</li>
+                    <li>Disipador de calor de aluminio sólido para alejar el calor de la memoria rápidamente.</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Related Products -->
+        <div class="mt-16">
+            <h2 class="text-xl font-bold mb-6">Productos Relacionados</h2>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+                <!-- Related 1 -->
+                <div class="bg-white border rounded-lg px-4 py-5 shadow-sm hover:shadow-md transition text-center flex flex-col items-center">
+                    <div class="h-32 w-full flex items-center justify-center overflow-hidden mb-4">
+                        <img src="https://images.unsplash.com/photo-1591799264318-7e6ef8ddb7ea?auto=format&fit=crop&q=80&w=150&h=150" alt="Related 1" class="object-contain h-full w-full mix-blend-multiply">
+                    </div>
+                    <a href="#" class="text-sm font-bold text-gray-800 hover:text-brand">AMD Ryzen 7 7800X3D</a>
+                    <span class="text-brand font-bold mt-2 font-lg">$449.00</span>
+                </div>
+                <!-- Related 2 -->
+                <div class="bg-white border rounded-lg px-4 py-5 shadow-sm hover:shadow-md transition text-center flex flex-col items-center">
+                    <div class="h-32 w-full flex items-center justify-center overflow-hidden mb-4">
+                        <img src="https://images.unsplash.com/photo-1587202372634-32705e3bf49c?auto=format&fit=crop&q=80&w=150&h=150" alt="Related 2" class="object-contain h-full w-full mix-blend-multiply">
+                    </div>
+                    <a href="#" class="text-sm font-bold text-gray-800 hover:text-brand">Gigabyte RTX 4070 Ti</a>
+                    <span class="text-brand font-bold mt-2 font-lg">$799.00</span>
+                </div>
+                <!-- Related 3 -->
+                <div class="bg-white border rounded-lg px-4 py-5 shadow-sm hover:shadow-md transition text-center flex flex-col items-center">
+                    <div class="h-32 w-full flex items-center justify-center overflow-hidden mb-4">
+                        <img src="https://m.media-amazon.com/images/I/51cqaiSEi9L._AC_UF894,1000_QL80_.jpg" alt="Related 3" class="object-contain h-full w-full mix-blend-multiply">
+                    </div>
+                    <a href="#" class="text-sm font-bold text-gray-800 hover:text-brand">Samsung 980 Pro 1TB</a>
+                    <span class="text-brand font-bold mt-2 font-lg">$89.99</span>
+                </div>
+                <!-- Related 4 -->
+                <div class="bg-white border rounded-lg px-4 py-5 shadow-sm hover:shadow-md transition text-center flex flex-col items-center">
+                    <div class="h-32 w-full flex items-center justify-center overflow-hidden mb-4">
+                        <img src="https://images.unsplash.com/photo-1541807084-5c52b6b3adef?auto=format&fit=crop&q=80&w=150&h=150" alt="Related 4" class="object-contain h-full w-full mix-blend-multiply">
+                    </div>
+                    <a href="#" class="text-sm font-bold text-gray-800 hover:text-brand">Corsair H150i Elite</a>
+                    <span class="text-brand font-bold mt-2 font-lg">$189.99</span>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-300 py-10 mt-auto">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div><div class="flex items-center mb-4"><i class="fa-solid fa-microchip text-brand text-2xl mr-2"></i><span class="font-bold text-xl text-white">TechGear</span></div><p class="text-sm text-gray-400">Tu tienda de confianza para armar la PC perfecta.</p></div>
+            <div>
+                <h4 class="text-white font-bold mb-4 uppercase text-sm">Enlaces Rápidos</h4>
+                <ul class="space-y-2 text-sm">
+                    <li><a href="info.html" class="hover:text-brand">Contacto</a></li>
+                    <li><a href="info.html" class="hover:text-brand">Preguntas Frecuentes</a></li>
+                    <li><a href="info.html" class="hover:text-brand">Devoluciones</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="text-white font-bold mb-4 uppercase text-sm">Soporte</h4><ul class="space-y-2 text-sm"><li><i class="fa-solid fa-envelope mr-2 text-brand"></i> soporte@techgear.com</li><li><i class="fa-solid fa-phone mr-2 text-brand"></i> +1 800 123 4567</li></ul>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto px-4 mt-8 pt-6 border-t border-gray-800 text-sm text-center">&copy; 2026 TechGear. Todos los derechos reservados.</div>
+    </footer>
+</body>
+</html>

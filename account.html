@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="description" content="Tienda virtual de componentes de computador y hardware de alto rendimiento.">
+  <meta name="keywords" content="tecnologia, hardware, pc gamer, componentes, tienda virtual">
+  <meta name="author" content="TechGear">
+  <link rel="shortcut icon" href="./favicon.svg" type="image/svg+xml" sizes="16x16">
+  <title>TechGear - Mi Cuenta</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="layout-container site-header-row">
+      <a href="index.html" class="brand-link"><i class="fa-solid fa-microchip"></i><span>TechGear</span></a>
+      <nav class="nav-main">
+        <a href="catalog.html" class="nav-link hide-mobile">Catalogo</a>
+        <a href="info.html" class="nav-link hide-mobile">Sobre Nosotros</a>
+        <a href="cart.html" class="nav-icon-link"><i class="fa-solid fa-shopping-cart"></i><span class="cart-count-badge js-cart-count">0</span></a>
+        <a href="account.html" class="nav-icon-link nav-link is-active"><i class="fa-solid fa-user"></i></a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="site-main">
+    <div class="layout-container account-layout" style="padding:2rem 0 3rem;">
+      <aside class="sidebar-panel account-card">
+        <div class="account-user">
+          <div class="account-avatar"><i class="fa-solid fa-user"></i></div>
+          <h3 style="margin:0;">Juan Perez</h3>
+          <p style="margin:0.2rem 0 0;color:var(--muted);font-size:0.85rem;">juan@ejemplo.com</p>
+        </div>
+
+        <nav style="padding-top:0.7rem;">
+          <a href="#" class="account-nav-link js-tab-link is-active" data-tab-target="orders"><i class="fa-solid fa-box"></i>Historial de Ordenes</a>
+          <a href="#" class="account-nav-link js-tab-link" data-tab-target="tracking"><i class="fa-solid fa-truck-fast"></i>Rastreo de Ordenes</a>
+          <a href="#" class="account-nav-link js-tab-link" data-tab-target="addresses"><i class="fa-solid fa-location-dot"></i>Direcciones</a>
+          <a href="#" class="account-nav-link js-tab-link" data-tab-target="profile"><i class="fa-solid fa-id-card"></i>Perfil</a>
+          <a href="login.html" class="account-nav-link" style="color:var(--danger);margin-top:0.8rem;"><i class="fa-solid fa-sign-out-alt"></i>Cerrar Sesion</a>
+        </nav>
+      </aside>
+
+      <section style="display:grid;gap:1rem;">
+        <article class="content-panel account-card js-tab-panel" data-tab-panel="orders">
+          <h2 class="section-title" style="font-size:1.25rem;">Historial de Ordenes</h2>
+          <div class="order-item">
+            <div>
+              <small style="display:block;color:#73859a;font-weight:800;">Orden #TG-84729</small>
+              <strong>10 Marzo, 2026 - 2 articulos</strong>
+            </div>
+            <div style="display:flex;gap:1rem;align-items:center;">
+              <strong style="font-size:1.1rem;">$219.00</strong>
+              <span class="order-status">Entregado</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="content-panel account-card js-tab-panel is-hidden" data-tab-panel="tracking">
+          <div style="display:flex;justify-content:space-between;align-items:center;">
+            <h2 class="section-title" style="font-size:1.25rem;margin:0;">Rastreo de Ordenes</h2>
+            <span style="color:var(--brand);font-weight:700;">Orden #TG-99381</span>
+          </div>
+
+          <div class="progress-tracker">
+            <div class="progress-line"></div>
+            <div class="progress-line-fill"></div>
+            <div class="progress-step is-done"><div class="progress-dot"><i class="fa-solid fa-check"></i></div><small>Procesando</small></div>
+            <div class="progress-step is-done"><div class="progress-dot"><i class="fa-solid fa-truck"></i></div><small>Enviado</small></div>
+            <div class="progress-step"><div class="progress-dot"><i class="fa-solid fa-box-open"></i></div><small>Entregado</small></div>
+          </div>
+
+          <p style="text-align:center;color:var(--muted);">Tu paquete ha sido enviado y esta en camino. Entrega estimada: 15 de Marzo, 2026.</p>
+        </article>
+
+        <article class="content-panel account-card js-tab-panel is-hidden" data-tab-panel="addresses">
+          <h2 class="section-title" style="font-size:1.25rem;">Direcciones de Envio</h2>
+          <div style="border:1px solid var(--brand);background:#edf6ff;border-radius:12px;padding:1rem;max-width:430px;">
+            <strong>Juan Perez</strong>
+            <p style="margin:0.6rem 0;color:var(--muted);">123 Calle Falsa<br>Apto 4B<br>Ciudad, Estado 12345<br>Colombia</p>
+            <button class="btn-outline" type="button">Editar</button>
+            <button class="btn-outline text-danger" type="button">Eliminar</button>
+          </div>
+          <div style="margin-top:1rem;"><button class="btn-dashed" type="button">+ Anadir Nueva Direccion</button></div>
+        </article>
+
+        <article class="content-panel account-card js-tab-panel is-hidden" data-tab-panel="profile">
+          <h2 class="section-title" style="font-size:1.25rem;">Perfil Personal</h2>
+          <form style="max-width:560px;display:grid;gap:0.8rem;">
+            <label><span class="form-label">Nombre Completo</span><input class="input-field" type="text" value="Juan Perez"></label>
+            <label><span class="form-label">Correo Electronico</span><input class="input-field" type="email" value="juan@ejemplo.com"></label>
+            <label><span class="form-label">Telefono</span><input class="input-field" type="tel" value="+57 300 123 4567"></label>
+            <div><button type="button" class="btn-primary">Guardar Cambios</button></div>
+          </form>
+        </article>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer"><div class="layout-container footer-note">&copy; 2026 TechGear. Todos los derechos reservados.</div></footer>
+  <script src="./script.js"></script>
+</body>
+</html>

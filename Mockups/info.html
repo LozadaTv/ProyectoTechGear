@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechGear - Información</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <script>tailwind.config = { theme: { extend: { colors: { brand: '#007bff' } } } }</script>
+</head>
+<body class="bg-gray-50 text-gray-800 flex flex-col min-h-screen font-sans">
+    
+    <!-- Navbar -->
+    <nav class="bg-white border-b shadow-sm sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex justify-between items-center h-16">
+            <a href="index.html" class="flex-shrink-0 flex items-center">
+                <i class="fa-solid fa-microchip text-brand text-2xl mr-2"></i><span class="font-bold text-xl text-gray-900">TechGear</span>
+            </a>
+            <div class="flex items-center space-x-6">
+                <a href="catalog.html" class="text-gray-600 hover:text-brand font-medium hidden md:block">Catálogo</a>
+                <a href="info.html" class="text-brand font-medium hidden md:block border-b-2 border-brand py-5">Sobre Nosotros</a>
+                <a href="cart.html" class="text-gray-600 hover:text-brand relative"><i class="fa-solid fa-shopping-cart text-xl"></i></a>
+                <a href="account.html" class="text-gray-600 hover:text-brand"><i class="fa-solid fa-user text-xl"></i></a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main -->
+    <main class="flex-grow max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12 w-full space-y-16">
+        
+        <!-- Section 1: Sobre Nosotros -->
+        <section id="sobre-nosotros" class="bg-white rounded-xl shadow-sm border border-gray-100 p-8">
+            <h2 class="text-3xl font-extrabold text-gray-900 mb-6 border-l-4 border-brand pl-4">Sobre Nosotros</h2>
+            <div class="text-gray-600 space-y-4 text-justify">
+                <p>Bienvenido a <strong class="text-gray-900">TechGear</strong>, tu destino principal para todo lo relacionado con componentes de computadoras y ensambles de alto rendimiento.</p>
+                <p>Nuestra misión es empoderar a gamers, creadores de contenido y profesionales de la tecnología brindándoles acceso rápido y seguro a lo último en procesadores, tarjetas gráficas y almacenamiento.</p>
+                <p>Nacidos en 2020 de la pasión por el hardware de calidad, hoy por hoy contamos con el respaldo y las certificaciones oficiales de marcas como NVIDIA, AMD e Intel.</p>
+            </div>
+        </section>
+
+        <!-- Section 2: Contacto (Form) -->
+        <section id="contacto" class="bg-white rounded-xl shadow-sm border border-gray-100 p-8">
+            <h2 class="text-3xl font-extrabold text-gray-900 mb-6 border-l-4 border-brand pl-4">Contacto</h2>
+            <form class="space-y-4 max-w-lg">
+                <div class="grid grid-cols-2 gap-4">
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-1">Nombre</label>
+                        <input type="text" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-brand focus:outline-none">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-1">Correo</label>
+                        <input type="email" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-brand focus:outline-none">
+                    </div>
+                </div>
+                <div>
+                    <label class="block text-sm font-medium text-gray-700 mb-1">Asunto</label>
+                    <input type="text" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-brand focus:outline-none">
+                </div>
+                <div>
+                    <label class="block text-sm font-medium text-gray-700 mb-1">Mensaje</label>
+                    <textarea rows="4" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-brand focus:outline-none resize-none"></textarea>
+                </div>
+                <button type="button" class="bg-brand text-white font-bold py-3 px-8 rounded-lg shadow hover:bg-blue-600 transition">Enviar Mensaje</button>
+            </form>
+        </section>
+
+        <!-- Section 3: FAQ -->
+        <section id="faq" class="bg-white rounded-xl shadow-sm border border-gray-100 p-8">
+            <h2 class="text-3xl font-extrabold text-gray-900 mb-6 border-l-4 border-brand pl-4">Preguntas Frecuentes (FAQ)</h2>
+            <div class="space-y-4">
+                <div class="border border-gray-200 rounded-lg p-4">
+                    <h4 class="font-bold text-gray-900 flex justify-between items-center cursor-pointer">
+                        ¿Hacen envíos a todo el país? 
+                        <i class="fa-solid fa-chevron-down text-brand"></i>
+                    </h4>
+                    <p class="text-sm text-gray-600 mt-2">Sí, hacemos envíos a nivel nacional a través de transportadoras aliadas. El tiempo de envío típico es de 2 a 5 días hábiles.</p>
+                </div>
+                <div class="border border-gray-200 rounded-lg p-4">
+                    <h4 class="font-bold text-gray-900 flex justify-between items-center cursor-pointer">
+                        ¿Los productos tienen garantía?
+                        <i class="fa-solid fa-chevron-down text-brand"></i>
+                    </h4>
+                    <p class="text-sm text-gray-600 mt-2 hidden">Absolutamente. Todos nuestros componentes vienen con garantía de fábrica que va desde 1 hasta 3 años, dependiendo de la marca y componente.</p>
+                </div>
+                <div class="border border-gray-200 rounded-lg p-4">
+                    <h4 class="font-bold text-gray-900 flex justify-between items-center cursor-pointer">
+                        ¿Ofrecen ensamble de PCs?
+                        <i class="fa-solid fa-chevron-down text-brand"></i>
+                    </h4>
+                    <p class="text-sm text-gray-600 mt-2 hidden">Sí, si compras todos los componentes base (Board, CPU, RAM, Fuente, Chasis) con nosotros, el ensamble es gratuito.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 4: Políticas -->
+        <section id="politicas" class="bg-white rounded-xl shadow-sm border border-gray-100 p-8 mb-8">
+            <h2 class="text-3xl font-extrabold text-gray-900 mb-6 border-l-4 border-brand pl-4">Políticas de Devolución</h2>
+            <div class="text-gray-600 space-y-4 text-sm leading-relaxed">
+                <p>Nuestra política de devolución y reembolso tiene una duración de 30 días. Si han pasado 30 días desde tu compra, desafortunadamente no podemos ofrecerte un reembolso o cambio.</p>
+                <p>Para ser elegible para una devolución, tu artículo debe estar sin usar, en las mismas condiciones en que lo recibiste y en el embalaje original sellado (no se aceptan CPU o tarjetas gráficas con sellos rotos por cuestiones de garantía).</p>
+                <ul class="list-disc pl-5">
+                    <li>Los costos de envío para devolver su artículo corren por cuenta del comprador.</li>
+                    <li>Sujeto a revisión técnica antes de procesar el reembolso.</li>
+                    <li>Los reembolsos se realizarán a través del mismo método de pago original.</li>
+                </ul>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-300 py-10 mt-auto">
+        <div class="max-w-7xl mx-auto px-4 grid grid-cols-1 md:grid-cols-3 gap-8 text-sm">
+            <div><div class="flex items-center mb-4"><i class="fa-solid fa-microchip text-brand text-2xl mr-2"></i><span class="font-bold text-white text-xl">TechGear</span></div></div>
+            <div>
+                <h4 class="text-white font-bold mb-4 uppercase">Información</h4>
+                <ul class="space-y-2">
+                    <li><a href="#sobre-nosotros" class="hover:text-brand">Sobre Nosotros</a></li>
+                    <li><a href="#contacto" class="hover:text-brand">Contacto</a></li>
+                    <li><a href="#politicas" class="hover:text-brand">Devoluciones</a></li>
+                </ul>
+            </div>
+            <div><h4 class="text-white font-bold mb-4 uppercase">Soporte</h4><p>contacto@techgear.com<br>+1 800 123 4567</p></div>
+        </div>
+    </footer>
+</body>
+</html>

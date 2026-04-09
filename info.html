@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="description" content="Tienda virtual de componentes de computador y hardware de alto rendimiento.">
+  <meta name="keywords" content="tecnologia, hardware, pc gamer, componentes, tienda virtual">
+  <meta name="author" content="TechGear">
+  <link rel="shortcut icon" href="./favicon.svg" type="image/svg+xml" sizes="16x16">
+  <title>TechGear - Informacion</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="layout-container site-header-row">
+      <a href="index.html" class="brand-link"><i class="fa-solid fa-microchip"></i><span>TechGear</span></a>
+      <nav class="nav-main">
+        <a href="catalog.html" class="nav-link hide-mobile">Catalogo</a>
+        <a href="info.html" class="nav-link is-active hide-mobile">Sobre Nosotros</a>
+        <a href="cart.html" class="nav-icon-link"><i class="fa-solid fa-shopping-cart"></i><span class="cart-count-badge js-cart-count">0</span></a>
+        <a href="account.html" class="nav-icon-link"><i class="fa-solid fa-user"></i></a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="site-main info-main">
+    <section id="sobre-nosotros" class="info-panel">
+      <h2>Sobre Nosotros</h2>
+      <p>Bienvenido a <strong>TechGear</strong>, tu destino principal para todo lo relacionado con componentes de computadoras y ensambles de alto rendimiento.</p>
+      <p>Nuestra mision es empoderar a gamers, creadores de contenido y profesionales de la tecnologia con acceso rapido y seguro a lo ultimo en procesadores, tarjetas graficas y almacenamiento.</p>
+      <p>Nacimos en 2020 por pasion al hardware de calidad y hoy contamos con respaldo oficial de marcas como NVIDIA, AMD e Intel.</p>
+    </section>
+
+    <section id="contacto" class="info-panel">
+      <h2>Contacto</h2>
+      <form style="display:grid;gap:0.8rem;max-width:620px;">
+        <div class="split-two">
+          <label><span class="form-label">Nombre</span><input class="input-field" type="text"></label>
+          <label><span class="form-label">Correo</span><input class="input-field" type="email"></label>
+        </div>
+        <label><span class="form-label">Asunto</span><input class="input-field" type="text"></label>
+        <label><span class="form-label">Mensaje</span><textarea class="textarea-field" rows="4"></textarea></label>
+        <div><button type="button" class="btn-primary">Enviar Mensaje</button></div>
+      </form>
+    </section>
+
+    <section id="faq" class="info-panel">
+      <h2>Preguntas Frecuentes (FAQ)</h2>
+      <article class="faq-item">
+        <button class="faq-question js-faq-toggle" type="button">Hacen envios a todo el pais? <i class="fa-solid fa-chevron-down"></i></button>
+        <p class="faq-answer">Si, hacemos envios nacionales con entrega tipica de 2 a 5 dias habiles.</p>
+      </article>
+      <article class="faq-item">
+        <button class="faq-question js-faq-toggle" type="button">Los productos tienen garantia? <i class="fa-solid fa-chevron-down"></i></button>
+        <p class="faq-answer is-hidden">Todos los componentes tienen garantia de fabrica de 1 a 3 anos segun marca y modelo.</p>
+      </article>
+      <article class="faq-item">
+        <button class="faq-question js-faq-toggle" type="button">Ofrecen ensamble de PCs? <i class="fa-solid fa-chevron-down"></i></button>
+        <p class="faq-answer is-hidden">Si compras los componentes base con nosotros, el ensamble es gratuito.</p>
+      </article>
+    </section>
+
+    <section id="politicas" class="info-panel">
+      <h2>Politicas de Devolucion</h2>
+      <p>Nuestra politica de devolucion y reembolso dura 30 dias desde la fecha de compra.</p>
+      <p>Para ser elegible, el articulo debe estar sin uso, en las mismas condiciones en que fue recibido y en su empaque original.</p>
+      <ul>
+        <li>El costo de envio de devolucion corre por cuenta del comprador.</li>
+        <li>Sujeto a revision tecnica antes de procesar reembolso.</li>
+        <li>Se reembolsa por el mismo metodo de pago original.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="layout-container footer-grid">
+      <div><a href="index.html" class="brand-link"><i class="fa-solid fa-microchip"></i><span>TechGear</span></a></div>
+      <div><h4 class="footer-title">Informacion</h4><p><a href="#sobre-nosotros">Sobre Nosotros</a></p><p><a href="#contacto">Contacto</a></p><p><a href="#politicas">Devoluciones</a></p></div>
+      <div><h4 class="footer-title">Soporte</h4><p>contacto@techgear.com<br>+1 800 123 4567</p></div>
+    </div>
+  </footer>
+
+  <script src="./script.js"></script>
+</body>
+</html>

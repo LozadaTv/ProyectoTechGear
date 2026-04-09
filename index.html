@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="description" content="Tienda virtual de componentes de computador y hardware de alto rendimiento.">
+  <meta name="keywords" content="tecnologia, hardware, pc gamer, componentes, tienda virtual">
+  <meta name="author" content="TechGear">
+  <link rel="shortcut icon" href="./favicon.svg" type="image/svg+xml" sizes="16x16">
+  <title>TechGear - Inicio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="layout-container site-header-row">
+      <a href="index.html" class="brand-link">
+        <i class="fa-solid fa-microchip"></i>
+        <span>TechGear</span>
+      </a>
+
+      <div class="search-box js-autocomplete">
+        <i class="fa-solid fa-search search-icon"></i>
+        <input class="search-input js-autocomplete-input" type="text" placeholder="Buscar productos...">
+        <div class="autocomplete-list js-autocomplete-list"></div>
+      </div>
+
+      <nav class="nav-main">
+        <a href="catalog.html" class="nav-link hide-mobile">Catalogo</a>
+        <a href="info.html" class="nav-link hide-mobile">Sobre Nosotros</a>
+        <a href="cart.html" class="nav-icon-link" aria-label="Carrito">
+          <i class="fa-solid fa-shopping-cart"></i>
+          <span class="cart-count-badge js-cart-count">0</span>
+        </a>
+        <a href="account.html" class="nav-icon-link" aria-label="Cuenta">
+          <i class="fa-solid fa-user"></i>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="site-main">
+    <section class="hero-section">
+      <div class="layout-container hero-layout">
+        <div>
+          <h1 class="hero-title">High-End<br><span>PC Builds</span></h1>
+          <p class="hero-text">Arma la computadora de tus suenos con los mejores componentes del mercado.</p>
+          <a href="catalog.html" class="btn-primary">Comprar Ahora</a>
+        </div>
+        <div class="hero-visual">
+          <img src="./img/Computer.png" alt="Monitor TechGear" class="hero-monitor-image">
+        </div>
+      </div>
+    </section>
+
+    <section class="section-block">
+      <div class="layout-container">
+        <h2 class="section-title is-centered">Nuestras Categorias</h2>
+        <ul class="category-list">
+          <li><a href="catalog.html" class="category-link"><span class="category-icon"><i class="fa-solid fa-microchip"></i></span><span class="category-name">CPU</span></a></li>
+          <li><a href="catalog.html" class="category-link"><span class="category-icon"><i class="fa-solid fa-vr-cardboard"></i></span><span class="category-name">GPU</span></a></li>
+          <li><a href="catalog.html" class="category-link"><span class="category-icon"><i class="fa-solid fa-memory"></i></span><span class="category-name">RAM</span></a></li>
+          <li><a href="catalog.html" class="category-link"><span class="category-icon"><i class="fa-solid fa-hard-drive"></i></span><span class="category-name">SSD</span></a></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section-block">
+      <div class="layout-container">
+        <h2 class="section-title">Productos Destacados</h2>
+        <div class="product-grid">
+          <article class="product-card">
+            <div class="product-media"><img src="https://images.unsplash.com/photo-1591799264318-7e6ef8ddb7ea?auto=format&fit=crop&q=80&w=200&h=200" alt="AMD Ryzen 9 7950X"></div>
+            <h3 class="product-title"><a href="product-detail.html">AMD Ryzen 9 7950X</a></h3>
+            <p class="product-meta">16 Cores, 32 Threads</p>
+            <div class="product-row"><span class="price-tag">$699.00</span><button class="btn-icon js-add-to-cart" data-product-id="p-ryzen9" data-product-name="AMD Ryzen 9 7950X" data-product-price="699"><i class="fa-solid fa-cart-plus"></i></button></div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-media"><img src="https://images.unsplash.com/photo-1587202372634-32705e3bf49c?auto=format&fit=crop&q=80&w=200&h=200" alt="NVIDIA RTX 4080"></div>
+            <h3 class="product-title"><a href="product-detail.html">NVIDIA RTX 4080</a></h3>
+            <p class="product-meta">16GB GDDR6X</p>
+            <div class="product-row"><span class="price-tag">$1,199.00</span><button class="btn-icon js-add-to-cart" data-product-id="p-rtx4080" data-product-name="NVIDIA RTX 4080" data-product-price="1199"><i class="fa-solid fa-cart-plus"></i></button></div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-media"><img src="https://http2.mlstatic.com/D_NQ_NP_616053-MLA99958751775_112025-O.webp" alt="Corsair 32GB DDR5"></div>
+            <h3 class="product-title"><a href="product-detail.html">Corsair 32GB DDR5</a></h3>
+            <p class="product-meta">6000MHz C36 RGB</p>
+            <div class="product-row"><span class="price-tag">$149.00</span><button class="btn-icon js-add-to-cart" data-product-id="p-corsair32" data-product-name="Corsair 32GB DDR5" data-product-price="149"><i class="fa-solid fa-cart-plus"></i></button></div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-media"><img src="https://m.media-amazon.com/images/I/51cqaiSEi9L._AC_UF894,1000_QL80_.jpg" alt="Samsung 990 PRO 2TB"></div>
+            <h3 class="product-title"><a href="product-detail.html">Samsung 990 PRO 2TB</a></h3>
+            <p class="product-meta">PCIe 4.0 NVMe SSD</p>
+            <div class="product-row"><span class="price-tag">$199.00</span><button class="btn-icon js-add-to-cart" data-product-id="p-sam990" data-product-name="Samsung 990 PRO 2TB" data-product-price="199"><i class="fa-solid fa-cart-plus"></i></button></div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="layout-container footer-grid">
+      <div>
+        <a href="index.html" class="brand-link"><i class="fa-solid fa-microchip"></i><span>TechGear</span></a>
+        <p>Tu tienda de confianza para armar la PC perfecta.</p>
+      </div>
+      <div>
+        <h4 class="footer-title">Enlaces Rapidos</h4>
+        <p><a href="info.html">Contacto</a></p>
+        <p><a href="info.html">Preguntas Frecuentes (FAQ)</a></p>
+        <p><a href="info.html">Politicas de Devolucion</a></p>
+      </div>
+      <div>
+        <h4 class="footer-title">Soporte</h4>
+        <p>soporte@techgear.com</p>
+        <p>+1 800 123 4567</p>
+      </div>
+    </div>
+    <div class="layout-container footer-note">&copy; 2026 TechGear. Todos los derechos reservados.</div>
+  </footer>
+
+  <script src="./script.js"></script>
+</body>
+</html>

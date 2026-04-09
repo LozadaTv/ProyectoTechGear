@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="description" content="Tienda virtual de componentes de computador y hardware de alto rendimiento.">
+  <meta name="keywords" content="tecnologia, hardware, pc gamer, componentes, tienda virtual">
+  <meta name="author" content="TechGear">
+  <link rel="shortcut icon" href="./favicon.svg" type="image/svg+xml" sizes="16x16">
+  <title>TechGear - Catalogo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="layout-container site-header-row">
+      <a href="index.html" class="brand-link"><i class="fa-solid fa-microchip"></i><span>TechGear</span></a>
+      <div class="search-box js-autocomplete">
+        <i class="fa-solid fa-search search-icon"></i>
+        <input class="search-input js-autocomplete-input" type="text" placeholder="Buscar productos...">
+        <div class="autocomplete-list js-autocomplete-list"></div>
+      </div>
+      <nav class="nav-main">
+        <a href="catalog.html" class="nav-link is-active hide-mobile">Catalogo</a>
+        <a href="info.html" class="nav-link hide-mobile">Sobre Nosotros</a>
+        <a href="cart.html" class="nav-icon-link"><i class="fa-solid fa-shopping-cart"></i><span class="cart-count-badge js-cart-count">0</span></a>
+        <a href="account.html" class="nav-icon-link"><i class="fa-solid fa-user"></i></a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="site-main">
+    <div class="layout-container catalog-layout">
+      <aside class="sidebar-panel">
+        <h3>Filtros</h3>
+
+        <div class="filter-group">
+          <h4>Precio Minimo</h4>
+          <input class="js-filter-price" type="range" min="0" max="2000" value="0">
+          <p>Desde <strong class="js-price-label">$0</strong></p>
+        </div>
+
+        <div class="filter-group">
+          <h4>Categoria</h4>
+          <label class="filter-check"><input class="js-filter-checkbox" data-group="category" type="checkbox" value="cpu">Procesadores (CPU)</label>
+          <label class="filter-check"><input class="js-filter-checkbox" data-group="category" type="checkbox" value="gpu">Tarjetas de Video (GPU)</label>
+          <label class="filter-check"><input class="js-filter-checkbox" data-group="category" type="checkbox" value="ram">Memoria RAM</label>
+          <label class="filter-check"><input class="js-filter-checkbox" data-group="category" type="checkbox" value="ssd">Almacenamiento (SSD)</label>
+        </div>
+
+        <div class="filter-group">
+          <h4>Marca</h4>
+          <label class="filter-check"><input class="js-filter-checkbox" data-group="brand" type="checkbox" value="amd">AMD</label>
+          <label class="filter-check"><input class="js-filter-checkbox" data-group="brand" type="checkbox" value="nvidia">NVIDIA</label>
+          <label class="filter-check"><input class="js-filter-checkbox" data-group="brand" type="checkbox" value="intel">Intel</label>
+          <label class="filter-check"><input class="js-filter-checkbox" data-group="brand" type="checkbox" value="corsair">Corsair</label>
+        </div>
+
+        <div class="filter-group">
+          <h4>Iluminacion</h4>
+          <label class="filter-check"><input class="js-filter-checkbox" data-group="rgb" type="checkbox" value="yes">Con RGB</label>
+          <label class="filter-check"><input class="js-filter-checkbox" data-group="rgb" type="checkbox" value="no">Sin RGB</label>
+        </div>
+      </aside>
+
+      <section>
+        <div class="results-toolbar surface-panel">
+          <span>Mostrando <strong class="js-results-count">6</strong> procesadores/componentes</span>
+          <label>Ordenar por:
+            <select class="select-field">
+              <option>Recomendados</option>
+              <option selected>Precio: Menor a Mayor</option>
+              <option>Precio: Mayor a Menor</option>
+              <option>Mas recientes</option>
+            </select>
+          </label>
+        </div>
+
+        <div class="product-grid js-catalog-root">
+          <article class="product-card js-product-card" data-price="69.99" data-category="ram" data-brand="corsair" data-rgb="no">
+            <div class="product-media"><img src="https://enjoyvideogames.com.co/wp-content/uploads/2025/10/20-236-909-02.webp" alt="Corsair Vengeance 16GB"></div>
+            <h3 class="product-title"><a href="product-detail.html">Corsair Vengeance 16GB</a></h3>
+            <p class="product-meta">DDR5 5200MHz, Sin RGB</p>
+            <div class="product-row"><span class="price-tag">$69.99</span><button class="btn-primary js-add-to-cart" data-product-id="p-corsair16" data-product-name="Corsair Vengeance 16GB" data-product-price="69.99">Agregar</button></div>
+          </article>
+
+          <article class="product-card js-product-card" data-price="49.99" data-category="ssd" data-brand="intel" data-rgb="no">
+            <div class="product-media"><img src="https://assets.micron.com/adobe/assets/urn:aaid:aem:6a66cf55-2ffa-4947-b2f4-1c57f00bfcd5/renditions/transformpng-1024-1024.png/as/crucial-p3-ssd-flat-front-image.png" alt="Crucial P3 1TB NVMe"></div>
+            <h3 class="product-title"><a href="product-detail.html">Crucial P3 1TB NVMe</a></h3>
+            <p class="product-meta">PCIe 3.0 M.2 2280</p>
+            <div class="product-row"><span class="price-tag">$49.99<span class="price-old">$59.99</span></span><button class="btn-primary js-add-to-cart" data-product-id="p-crucial1tb" data-product-name="Crucial P3 1TB NVMe" data-product-price="49.99">Agregar</button></div>
+          </article>
+
+          <article class="product-card js-product-card" data-price="129.99" data-category="ram" data-brand="corsair" data-rgb="yes">
+            <div class="product-media"><img src="https://images.unsplash.com/photo-1541807084-5c52b6b3adef?auto=format&fit=crop&q=80&w=200&h=200" alt="G.Skill Trident Z5 RGB 32GB"></div>
+            <h3 class="product-title"><a href="product-detail.html">G.Skill Trident Z5 RGB 32GB</a></h3>
+            <p class="product-meta">DDR5 6000MHz CL30</p>
+            <div class="product-row"><span class="price-tag">$129.99</span><button class="btn-primary js-add-to-cart" data-product-id="p-gskill32" data-product-name="G.Skill Trident Z5 RGB 32GB" data-product-price="129.99">Agregar</button></div>
+          </article>
+
+          <article class="product-card js-product-card" data-price="319.99" data-category="cpu" data-brand="intel" data-rgb="no">
+            <div class="product-media"><img src="https://images.unsplash.com/photo-1555680202-c86f0e12f086?auto=format&fit=crop&q=80&w=200&h=200" alt="Intel Core i5-13600K"></div>
+            <h3 class="product-title"><a href="product-detail.html">Intel Core i5-13600K</a></h3>
+            <p class="product-meta">14 Cores, LGA 1700</p>
+            <div class="product-row"><span class="price-tag">$319.99</span><button class="btn-primary js-add-to-cart" data-product-id="p-i5-13600k" data-product-name="Intel Core i5-13600K" data-product-price="319.99">Agregar</button></div>
+          </article>
+
+          <article class="product-card js-product-card" data-price="449" data-category="cpu" data-brand="amd" data-rgb="no">
+            <div class="product-media"><img src="https://images.unsplash.com/photo-1591799264318-7e6ef8ddb7ea?auto=format&fit=crop&q=80&w=200&h=200" alt="AMD Ryzen 7 7800X3D"></div>
+            <h3 class="product-title"><a href="product-detail.html">AMD Ryzen 7 7800X3D</a></h3>
+            <p class="product-meta">8 Cores, AM5, 3D V-Cache</p>
+            <div class="product-row"><span class="price-tag">$449.00</span><button class="btn-primary js-add-to-cart" data-product-id="p2" data-product-name="AMD Ryzen 7 7800X3D" data-product-price="449">Agregar</button></div>
+          </article>
+
+          <article class="product-card js-product-card" data-price="599.99" data-category="gpu" data-brand="nvidia" data-rgb="no">
+            <div class="product-media"><img src="https://images.unsplash.com/photo-1587202372634-32705e3bf49c?auto=format&fit=crop&q=80&w=200&h=200" alt="ASUS Dual RTX 4070"></div>
+            <h3 class="product-title"><a href="product-detail.html">ASUS Dual RTX 4070</a></h3>
+            <p class="product-meta">12GB GDDR6X, DLSS 3</p>
+            <div class="product-row"><span class="price-tag">$599.99</span><button class="btn-primary js-add-to-cart" data-product-id="p-rtx4070" data-product-name="ASUS Dual RTX 4070" data-product-price="599.99">Agregar</button></div>
+          </article>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="layout-container footer-grid">
+      <div><a href="index.html" class="brand-link"><i class="fa-solid fa-microchip"></i><span>TechGear</span></a><p>Tu tienda de confianza para armar la PC perfecta.</p></div>
+      <div><h4 class="footer-title">Enlaces Rapidos</h4><p><a href="info.html">Contacto</a></p><p><a href="info.html">Preguntas Frecuentes (FAQ)</a></p><p><a href="info.html">Politicas de Devolucion</a></p></div>
+      <div><h4 class="footer-title">Soporte</h4><p>soporte@techgear.com</p><p>+1 800 123 4567</p></div>
+    </div>
+    <div class="layout-container footer-note">&copy; 2026 TechGear. Todos los derechos reservados.</div>
+  </footer>
+
+  <script src="./script.js"></script>
+</body>
+</html>

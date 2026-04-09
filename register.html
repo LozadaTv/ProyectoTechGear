@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="description" content="Tienda virtual de componentes de computador y hardware de alto rendimiento.">
+  <meta name="keywords" content="tecnologia, hardware, pc gamer, componentes, tienda virtual">
+  <meta name="author" content="TechGear">
+  <link rel="shortcut icon" href="./favicon.svg" type="image/svg+xml" sizes="16x16">
+  <title>TechGear - Registro</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="layout-container site-header-row" style="justify-content:center;">
+      <a href="index.html" class="brand-link"><i class="fa-solid fa-microchip"></i><span>TechGear</span></a>
+    </div>
+  </header>
+
+  <main class="site-main auth-wrap">
+    <section class="auth-panel">
+      <h1 class="page-heading" style="font-size:1.9rem;text-align:center;">Crear Cuenta</h1>
+      <form style="display:grid;gap:0.8rem;">
+        <label><span class="form-label">Nombre Completo</span><input class="input-field" type="text" placeholder="Juan Perez"></label>
+        <label><span class="form-label">Correo Electronico</span><input class="input-field" type="email" placeholder="correo@ejemplo.com"></label>
+        <label><span class="form-label">Contrasena</span><input class="input-field" type="password" placeholder="........"></label>
+        <label><span class="form-label">Confirmar Contrasena</span><input class="input-field" type="password" placeholder="........"></label>
+        <label style="font-size:0.84rem;color:var(--muted);"><input type="checkbox"> Acepto los Terminos y Condiciones y la Politica de Privacidad de TechGear.</label>
+        <button type="button" onclick="window.location.href='login.html'" class="btn-primary">Registrarse</button>
+      </form>
+
+      <p style="text-align:center;color:var(--muted);margin-top:1.2rem;">Ya tienes una cuenta? <a href="login.html" style="color:var(--brand);font-weight:700;">Inicia Sesion</a></p>
+    </section>
+  </main>
+
+  <footer class="site-footer" style="padding:1rem 0;"><div class="layout-container footer-note" style="margin-top:0;border:0;">&copy; 2026 TechGear. Todos los derechos reservados.</div></footer>
+  <script src="./script.js"></script>
+</body>
+</html>

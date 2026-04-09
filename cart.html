@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="description" content="Tienda virtual de componentes de computador y hardware de alto rendimiento.">
+  <meta name="keywords" content="tecnologia, hardware, pc gamer, componentes, tienda virtual">
+  <meta name="author" content="TechGear">
+  <link rel="shortcut icon" href="./favicon.svg" type="image/svg+xml" sizes="16x16">
+  <title>TechGear - Carrito de Compras</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="layout-container site-header-row">
+      <a href="index.html" class="brand-link">
+        <i class="fa-solid fa-microchip"></i><span>TechGear</span>
+      </a>
+      <nav class="nav-main">
+        <a href="catalog.html" class="nav-link hide-mobile">Catálogo</a>
+        <a href="info.html" class="nav-link hide-mobile">Sobre Nosotros</a>
+        <a href="cart.html" class="nav-icon-link is-active" aria-current="page"><i class="fa-solid fa-shopping-cart"></i><span class="cart-count-badge js-cart-count">0</span></a>
+        <a href="account.html" class="nav-icon-link"><i class="fa-solid fa-user"></i></a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="site-main">
+    <div class="layout-container" style="padding:2.5rem 0 2rem;">
+      <h1 class="page-heading" style="font-size:2rem;"><i class="fa-solid fa-cart-shopping" style="color:var(--brand);margin-right:0.7rem;"></i>Tu Carrito</h1>
+
+      <div class="cart-layout" style="gap:2rem;align-items:start;">
+        <section>
+          <div class="table-panel" style="overflow:hidden;">
+            <table class="cart-table js-cart-table">
+              <thead>
+                <tr>
+                  <th style="padding:1rem 1rem;">Producto</th>
+                  <th style="padding:1rem 1rem;text-align:center;">Precio</th>
+                  <th style="padding:1rem 1rem;text-align:center;">Cant.</th>
+                  <th style="padding:1rem 1rem;text-align:right;">Subtotal</th>
+                  <th style="padding:1rem 0.75rem;text-align:center;"></th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr data-cart-id="p1">
+                  <td style="padding:1rem;">
+                    <div class="cart-item-info" style="align-items:center;">
+                      <div class="cart-thumb">
+                        <img src="https://http2.mlstatic.com/D_NQ_NP_714013-MLB52912102402_122022-O.webp" alt="Corsair Vengeance RGB DDR5">
+                      </div>
+                      <div>
+                        <a href="product-detail.html" style="font-weight:800;color:#1f2a37;display:block;">Corsair Vengeance RGB DDR5</a>
+                        <span style="font-size:0.78rem;color:var(--muted);">32GB (2x16GB) 6000MHz</span>
+                        <div style="display:none;font-weight:800;color:#1f2a37;margin-top:0.25rem;">$129.99</div>
+                      </div>
+                    </div>
+                  </td>
+                  <td style="padding:1rem;text-align:center;font-weight:600;">$129.99</td>
+                  <td style="padding:1rem;text-align:center;">
+                    <div class="qty-control" aria-label="Cantidad de Corsair Vengeance RGB DDR5">
+                      <button class="js-qty-btn" data-action="minus" type="button" aria-label="Disminuir">-</button>
+                      <input class="js-qty-input" type="text" value="2" readonly>
+                      <button class="js-qty-btn" data-action="plus" type="button" aria-label="Aumentar">+</button>
+                    </div>
+                  </td>
+                  <td class="js-row-subtotal" style="padding:1rem;text-align:right;font-weight:800;color:#1f2a37;">$259.98</td>
+                  <td style="padding:1rem;text-align:center;">
+                    <button class="js-remove-item text-danger" type="button" aria-label="Eliminar producto"><i class="fa-solid fa-trash"></i></button>
+                  </td>
+                </tr>
+                <tr data-cart-id="p2">
+                  <td style="padding:1rem;">
+                    <div class="cart-item-info" style="align-items:center;">
+                      <div class="cart-thumb">
+                        <img src="https://images.unsplash.com/photo-1591799264318-7e6ef8ddb7ea?auto=format&fit=crop&q=80&w=150&h=150" alt="AMD Ryzen 7 7800X3D">
+                      </div>
+                      <div>
+                        <a href="product-detail.html" style="font-weight:800;color:#1f2a37;display:block;">AMD Ryzen 7 7800X3D</a>
+                        <span style="font-size:0.78rem;color:var(--muted);">8 Cores, AM5</span>
+                        <div style="display:none;font-weight:800;color:#1f2a37;margin-top:0.25rem;">$449.00</div>
+                      </div>
+                    </div>
+                  </td>
+                  <td style="padding:1rem;text-align:center;font-weight:600;">$449.00</td>
+                  <td style="padding:1rem;text-align:center;">
+                    <div class="qty-control" aria-label="Cantidad de AMD Ryzen 7 7800X3D">
+                      <button class="js-qty-btn" data-action="minus" type="button" aria-label="Disminuir">-</button>
+                      <input class="js-qty-input" type="text" value="1" readonly>
+                      <button class="js-qty-btn" data-action="plus" type="button" aria-label="Aumentar">+</button>
+                    </div>
+                  </td>
+                  <td class="js-row-subtotal" style="padding:1rem;text-align:right;font-weight:800;color:#1f2a37;">$449.00</td>
+                  <td style="padding:1rem;text-align:center;">
+                    <button class="js-remove-item text-danger" type="button" aria-label="Eliminar producto"><i class="fa-solid fa-trash"></i></button>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div style="margin-top:1.5rem;display:flex;gap:1rem;align-items:center;">
+            <input class="input-field" type="text" placeholder="Código de descuento" style="flex:1;">
+            <button class="btn-secondary" type="button">Aplicar</button>
+          </div>
+
+          <a href="catalog.html" class="nav-link" style="border:0;display:inline-flex;align-items:center;gap:0.5rem;margin-top:1.4rem;color:var(--brand);padding:0;">
+            <i class="fa-solid fa-arrow-left"></i> Continuar Comprando
+          </a>
+        </section>
+
+        <aside class="summary-panel" style="width:100%;">
+          <h2 class="section-title" style="font-size:1.25rem;padding-bottom:0.8rem;border-bottom:1px solid var(--line);margin-bottom:1rem;">Resumen de Costos</h2>
+
+          <div style="display:grid;gap:0.85rem;margin-bottom:1.2rem;">
+            <div class="summary-row" style="margin:0;"><span>Subtotal (<span class="js-summary-items">3</span> artículos)</span><span class="js-summary-subtotal">$708.98</span></div>
+            <div class="summary-row" style="margin:0;"><span>Envío Estándar</span><span class="js-summary-shipping">$15.00</span></div>
+            <div class="summary-row" style="margin:0;color:var(--ok);"><span>Descuento Aplicado</span><span>-$0.00</span></div>
+            <div class="summary-row" style="margin:0;"><span>Impuestos (Calculado en checkout)</span><span>--</span></div>
+          </div>
+
+          <div style="border-top:1px solid var(--line);padding-top:1rem;margin-bottom:1.2rem;">
+            <div style="display:flex;justify-content:space-between;align-items:end;gap:1rem;">
+              <span style="font-weight:800;color:#1f2a37;">Total a Pagar</span>
+              <span class="js-summary-total" style="font-size:1.7rem;font-weight:800;color:var(--brand);">$723.98</span>
+            </div>
+            <p style="margin:0.3rem 0 0;text-align:right;font-size:0.78rem;color:var(--muted);">Excluye impuestos</p>
+          </div>
+
+          <button class="btn-checkout" type="button" style="height:3.35rem;border-radius:14px;box-shadow:0 12px 20px rgba(0,123,255,0.18);"><i class="fa-solid fa-lock" style="margin-right:0.5rem;"></i> Proceder al Pago (Checkout)</button>
+
+          <div style="margin-top:1.3rem;">
+            <p style="margin:0 0 0.7rem;text-align:center;font-size:0.72rem;color:var(--muted);font-weight:800;letter-spacing:0.06em;text-transform:uppercase;">Pagos Seguros Garantizados</p>
+            <div style="display:flex;justify-content:center;gap:0.75rem;font-size:1.8rem;color:#c5ccd6;">
+              <i class="fa-brands fa-cc-visa"></i>
+              <i class="fa-brands fa-cc-mastercard"></i>
+              <i class="fa-brands fa-cc-paypal"></i>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="layout-container footer-grid">
+      <div>
+        <a href="index.html" class="brand-link"><i class="fa-solid fa-microchip"></i><span>TechGear</span></a>
+        <p>Tu tienda de confianza para armar la PC perfecta.</p>
+      </div>
+      <div>
+        <h4 class="footer-title">Enlaces Rápidos</h4>
+        <p><a href="info.html">Contacto / FAQs</a></p>
+      </div>
+      <div>
+        <h4 class="footer-title">Soporte</h4>
+        <p>soporte@techgear.com</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./script.js"></script>
+</body>
+</html>
